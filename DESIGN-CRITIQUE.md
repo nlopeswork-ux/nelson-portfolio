@@ -100,3 +100,20 @@ Estado atual, do `index.css`:
 5. Verificar o flip em touch/teclado e o que mostra o verso (M5).
 6. Showreel: pulso laranja, trocar blocos tipo wireframe, fade do poster ao vídeo (M15).
 7. Contraste/tamanho dos textos auxiliares; fechar escala de azuis e cinzentos; rever a nova linha de papéis em mobile.
+
+## 8. Passagem de marca "Thread & Dot" (2026-11-28)
+
+**O quê.** Ficou escrito o sistema do logótipo: letras azuis (estrutura), pílula lilás (o fio) e ponto laranja (o momento, no fim do fio). Regras em `AGENTS.md`, secção "Brand semantics (Thread & Dot)".
+
+**Mudanças.**
+- Token `--color-thread` (`#E2E8FB`) para todos os elementos de fio: marcador do hero, pincel do About, linha da roda do Journey e pílula do logótipo do rodapé.
+- `TitleStop`: o ponto laranja desenhado no fim de títulos-frase (Home, Work, Journey, Contacto). Saíram o ponto flutuante do hero e os pontos à esquerda dos títulos (Work, About).
+- Cases: o ponto laranja da faixa de métricas passa para a métrica de resultado. Cases sem métrica de resultado medida no cabeçalho (o ponto fica na mais próxima, sem números novos): IntelliForge (8 capacidades entregues), Agentic UX Flow (4 checkpoints humanos), NEOT (270+ ecrãs de teste), Tamkeen (4 fases anuais) e NeoBank (só hipóteses). OneRAK (97,8%) e Design System (25%) já tinham resultado.
+- About: pincel nasce no canto da foto e termina com o ponto laranja (chega depois do traço); Filosofia em linhas com fio de cabelo, sem números, sem pontos, sem caixa; citação em `--font-display`; treemap só em azuis; metodologias com um único tratamento. Sem Georgia em nenhum sítio.
+- Work: citações nos cartões sem caixa cinzenta; removido o brilho laranja/azul atrás de "How I work with AI agents".
+- Journey: a roda é recortada em cima (título) e em baixo (rodapé); o brilho do cabeçalho mantém-se.
+- Copy EN/PT: voz calma, sem "actually/realmente", sem travessões em títulos e leads, títulos em sentence case, "caso" como termo único.
+
+**Mantido de propósito.** Brilho do Journey, marquee de skills, faixa de métricas dos cases (cartões e sombra), vídeo do hero (fica para depois).
+
+- **2026-11-28 · Citações nos cartões do Work:** passam a texto simples entre aspas tipográficas («…» em PT, “…” em EN), sem caixa, sem barra e sem glifo grande. Motivo: a caixa tingida era uma caixa dentro de um cartão; a alternativa com barra de acento foi rejeitada por ser ruído visual. A filosofia do About volta ao desenho anterior (caixas tingidas) só com o número, sem o ponto laranja.

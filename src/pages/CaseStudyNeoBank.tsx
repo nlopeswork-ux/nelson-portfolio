@@ -68,13 +68,13 @@ const copy = {
       { label: 'Deliverable', value: '24 high-fidelity screens (Phase 1) · AI-native concept prototype (Phase 2)', short: '24 screens (Phase 1) · AI concept (Phase 2)' },
     ],
     stats: [
-      { value: '~8s', label: 'Hypothesis: time to first answer (down from ~20s / 4 taps)' },
+      { outcome: true, value: '~8s', label: 'Hypothesis: time to first answer (down from ~20s / 4 taps)' },
       { value: '60–70%', label: 'Hypothesis: AI containment rate for routine requests' },
       { value: '100%', label: 'Design guarantee: money-movement actions requiring explicit confirmation' },
     ],
     hook: 'The same banking product, reimagined twice: once as a better app, and once as a different kind of product — where the AI conversation is the interface, not a feature bolted onto it.',
     conceptNote: 'Concept exploration — these are pre-launch hypotheses, not measured results.',
-    twoPhasesTitle: 'Two Phases of the Same Reimagine',
+    twoPhasesTitle: 'Two phases of the same reimagine',
     phase1Label: 'Phase 1 — Rebuilding the App',
     phase1Body: 'Started as a full-channel redesign of a legacy banking app: nine competitors benchmarked, four personas defined (from a low-confidence retiree to a high-frequency optimiser), the information architecture rebuilt end to end, and 24 high-fidelity screens shipped across Light, Dark, High-Contrast and Web themes. AI was in scope — but only as one feature among many: a support chatbot, reachable from an icon, answering questions the rest of the app couldn\'t.',
     phase1Cards: [
@@ -87,7 +87,7 @@ const copy = {
     ],
     phase2Label: 'Phase 2 — NeoBank: AI as the Interface',
     phase2Body: "Phase 2 asked a leadership-level question: if the assistant is capable enough to check a balance, move money and explain spending, why is it hidden behind an icon? NeoBank keeps the same information architecture and the same personas, but puts a conversational, agentic assistant on the home screen — while keeping the original dashboard and a task-based Banking Hub one tap away, for anyone who doesn't want to type or talk.",
-    whatChangedTitle: 'What Changed',
+    whatChangedTitle: 'What changed',
     whatChangedHeaders: ['', 'App Redesign (Phase 1)', 'NeoBank (Phase 2)'],
     whatChanged: [
       { row: "AI's role", phase1: 'One feature among many (a chatbot)', phase2: 'The primary interface' },
@@ -96,7 +96,7 @@ const copy = {
       { row: 'Support for low-confidence users', phase1: 'Chatbot as a fallback if lost', phase2: 'Guided, step-by-step conversation with confirmations' },
       { row: 'Trust & auditability', phase1: 'Standard transaction history', phase2: 'Persistent AI disclaimer + a visible action log ("Recent Chat")' },
     ],
-    hypothesesTitle: 'Success Metrics — Hypotheses',
+    hypothesesTitle: 'Success metrics: hypotheses',
     hypothesesNote: 'NeoBank is a concept exploration, not a shipped or user-tested product — there is no real usage data behind it. What follows are the hypotheses a Lead Product Designer would set before build, to know whether the AI-first direction is actually working once it ships, not claims about measured results.',
     hypothesesHeaders: ['Metric', 'Hypothesis / Target', 'Why This Metric'],
     hypotheses: [
@@ -106,13 +106,13 @@ const copy = {
       { metric: 'Dashboard fallback rate', target: 'Kept intentionally at 10–20% of sessions, not driven to zero', why: 'A healthy sign the traditional view still serves lower-confidence users.' },
       { metric: 'Confirmation compliance on money movement', target: '100% of transfers/payments/limit changes require an explicit confirm step', why: 'A non-negotiable trust guardrail.' },
     ],
-    validationTitle: "How I'd Validate This Next",
+    validationTitle: "How I'd validate this next",
     validationSteps: [
       { n: '1', title: 'Moderated usability sessions', body: 'The same three tasks — check balance, transfer money, freeze a card — run dashboard-first vs. conversation-first, to see where each genuinely wins.' },
       { n: '2', title: 'A/B the default landing experience', body: 'Chat vs. dashboard, for a slice of existing users — watch adoption and drop-off, not just stated preference.' },
       { n: '3', title: 'Track containment rate and escalation reasons weekly post-launch', body: 'Treat every escalation reason as a probable next intent to design for.' },
     ],
-    processTitle: 'Behind the Process',
+    processTitle: 'Behind the process',
     processIntro: 'One FigJam board carried the whole project — trends and competitive research, personas, the rebuilt site map, and the user flows for every core task — before any of it narrowed to the screens above.',
     processImages: [
       { alt: 'Full FigJam board — Research, Define, Ideation and Design tracks side by side', caption: 'The full board — Research (trends, personas, competitive and UI analysis), Define (problem, site map, user flows), Ideation and Design, all worked in one place.' },
@@ -133,13 +133,13 @@ const copy = {
       { label: 'Entregável', value: '24 ecrãs de alta fidelidade (Fase 1) · protótipo de conceito nativo em IA (Fase 2)', short: '24 ecrãs (Fase 1) · conceito de IA (Fase 2)' },
     ],
     stats: [
-      { value: '~8s', label: 'Hipótese: tempo até à primeira resposta (de ~20s / 4 toques)' },
+      { outcome: true, value: '~8s', label: 'Hipótese: tempo até à primeira resposta (de ~20s / 4 toques)' },
       { value: '60–70%', label: 'Hipótese: taxa de resolução por IA para pedidos de rotina' },
       { value: '100%', label: 'Garantia de design: ações de movimento de dinheiro exigem confirmação explícita' },
     ],
     hook: 'O mesmo produto bancário, reimaginado duas vezes: uma como uma app melhor, e outra como um tipo de produto diferente — onde a conversa com a IA é a interface, não uma funcionalidade adicionada por cima.',
     conceptNote: 'Exploração de conceito — estas são hipóteses pré-lançamento, não resultados medidos.',
-    twoPhasesTitle: 'Duas Fases da Mesma Reimaginação',
+    twoPhasesTitle: 'Duas fases da mesma reimaginação',
     phase1Label: 'Fase 1 — Reconstruir a App',
     phase1Body: 'Começou como um redesign full-channel de uma app bancária legada: nove concorrentes avaliados, quatro personas definidas (de um reformado com pouca confiança digital a um otimizador de alta frequência), a arquitetura de informação reconstruída de ponta a ponta, e 24 ecrãs de alta fidelidade entregues nos temas Claro, Escuro, Alto Contraste e Web. A IA estava no âmbito — mas apenas como mais uma funcionalidade entre várias: um chatbot de suporte, acessível a partir de um ícone, a responder a perguntas que o resto da app não conseguia.',
     phase1Cards: [
@@ -152,7 +152,7 @@ const copy = {
     ],
     phase2Label: 'Fase 2 — NeoBank: a IA como Interface',
     phase2Body: 'A Fase 2 colocou uma pergunta ao nível de liderança: se o assistente é capaz de consultar um saldo, mover dinheiro e explicar despesas, porque está escondido atrás de um ícone? A NeoBank mantém a mesma arquitetura de informação e as mesmas personas, mas coloca um assistente conversacional e agêntico no ecrã principal — mantendo o dashboard original e um Banking Hub orientado a tarefas a um toque de distância, para quem não quer escrever ou falar.',
-    whatChangedTitle: 'O Que Mudou',
+    whatChangedTitle: 'O que mudou',
     whatChangedHeaders: ['', 'Redesign da App (Fase 1)', 'NeoBank (Fase 2)'],
     whatChanged: [
       { row: 'Papel da IA', phase1: 'Uma funcionalidade entre várias (um chatbot)', phase2: 'A interface principal' },
@@ -161,7 +161,7 @@ const copy = {
       { row: 'Apoio a utilizadores com menos confiança', phase1: 'Chatbot como alternativa se perdidos', phase2: 'Conversa guiada, passo a passo, com confirmações' },
       { row: 'Confiança e auditabilidade', phase1: 'Histórico de transações padrão', phase2: 'Aviso de IA persistente + registo de ações visível ("Recent Chat")' },
     ],
-    hypothesesTitle: 'Métricas de Sucesso — Hipóteses',
+    hypothesesTitle: 'Métricas de sucesso: hipóteses',
     hypothesesNote: 'A NeoBank é uma exploração de conceito, não um produto lançado ou testado com utilizadores — não há dados de uso reais por trás dela. O que se segue são as hipóteses que um Lead Product Designer definiria antes da construção, para saber se a direção AI-first está de facto a funcionar assim que for lançada — não afirmações sobre resultados medidos.',
     hypothesesHeaders: ['Métrica', 'Hipótese / Objetivo', 'Porquê Esta Métrica'],
     hypotheses: [
@@ -171,13 +171,13 @@ const copy = {
       { metric: 'Taxa de recurso ao dashboard', target: 'Mantida propositadamente em 10–20% das sessões, não reduzida a zero', why: 'Um sinal saudável de que a vista tradicional continua a servir utilizadores com menos confiança.' },
       { metric: 'Conformidade de confirmação em movimentos de dinheiro', target: '100% das transferências/pagamentos/alterações de limite exigem um passo de confirmação explícito', why: 'Uma salvaguarda de confiança não negociável.' },
     ],
-    validationTitle: 'Como Validaria Isto a Seguir',
+    validationTitle: 'Como validaria isto a seguir',
     validationSteps: [
       { n: '1', title: 'Sessões de usabilidade moderadas', body: 'As mesmas três tarefas — consultar saldo, transferir dinheiro, bloquear um cartão — testadas dashboard-first vs. conversation-first, para ver onde cada uma vence genuinamente.' },
       { n: '2', title: 'A/B à experiência de entrada por omissão', body: 'Chat vs. dashboard, numa fatia de utilizadores existentes — observar adoção e abandono, não apenas preferência declarada.' },
       { n: '3', title: 'Acompanhar semanalmente a taxa de resolução e os motivos de escalada após o lançamento', body: 'Tratar cada motivo de escalada como uma provável próxima intenção a desenhar.' },
     ],
-    processTitle: 'Por Trás do Processo',
+    processTitle: 'Por trás do processo',
     processIntro: 'Um único board em FigJam carregou todo o projeto — tendências e investigação competitiva, personas, o mapa do site reconstruído, e os fluxos de utilizador para cada tarefa principal — antes de tudo isso convergir nos ecrãs acima.',
     processImages: [
       { alt: 'Board FigJam completo — pistas de Research, Define, Ideation e Design lado a lado', caption: 'O board completo — Research (tendências, personas, análise competitiva e de UI), Define (problema, mapa do site, fluxos de utilizador), Ideation e Design, tudo trabalhado no mesmo sítio.' },
