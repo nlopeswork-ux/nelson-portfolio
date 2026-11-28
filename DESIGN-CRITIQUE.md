@@ -108,11 +108,11 @@ Estado atual, do `index.css`:
 **Mudanças.**
 - Token `--color-thread` (`#E2E8FB`) para todos os elementos de fio: marcador do hero, pincel do About, linha da roda do Journey e pílula do logótipo do rodapé.
 - `TitleStop`: o ponto laranja desenhado no fim de títulos-frase (Home, Work, Journey, Contacto). Saíram o ponto flutuante do hero e os pontos à esquerda dos títulos (Work, About).
-- Cases: o ponto laranja da faixa de métricas passa para a métrica de resultado. Cases sem métrica de resultado medida no cabeçalho (o ponto fica na mais próxima, sem números novos): IntelliForge (8 capacidades entregues), Agentic UX Flow (4 checkpoints humanos), NEOT (270+ ecrãs de teste), Tamkeen (4 fases anuais) e NeoBank (só hipóteses). OneRAK (97,8%) e Design System (25%) já tinham resultado.
-- About: pincel nasce no canto da foto e termina com o ponto laranja (chega depois do traço); Filosofia em linhas com fio de cabelo, sem números, sem pontos, sem caixa; citação em `--font-display`; treemap só em azuis; metodologias com um único tratamento. Sem Georgia em nenhum sítio.
+- Cases: o ponto laranja da faixa de métricas passa para a métrica de resultado e só aparece onde há resultado: OneRAK (97,8%), Design System (25%), IntelliForge (8 capacidades entregues) e Agentic UX Flow (4 checkpoints humanos). Tamkeen, NEOT e NeoBank ficam sem ponto (só âmbito, ecrãs de teste ou hipótese), sem números novos.
+- About: pincel nasce no canto da foto e termina com o ponto laranja (chega depois do traço); filosofia em caixas tingidas com números 01–05 e sem pontos laranja (única exceção à regra "caixa tingida só para dados"); citação em `--font-display`; treemap só em azuis; metodologias com um único tratamento. Sem Georgia em nenhum sítio.
 - Work: citações nos cartões sem caixa cinzenta; removido o brilho laranja/azul atrás de "How I work with AI agents".
 - Journey: a roda é recortada em cima (título) e em baixo (rodapé); o brilho do cabeçalho mantém-se.
-- Copy EN/PT: voz calma, sem "actually/realmente", sem travessões em títulos e leads, títulos em sentence case, "caso" como termo único.
+- Copy EN/PT: voz calma, sem "actually/realmente", sem travessões em títulos e leads, títulos em sentence case, "caso" como termo único. Rodapé PT: "Feito com cuidado e um toque de irreverência."
 
 **Mantido de propósito.** Brilho do Journey, marquee de skills, faixa de métricas dos cases (cartões e sombra), vídeo do hero (fica para depois).
 

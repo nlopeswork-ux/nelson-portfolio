@@ -57,7 +57,7 @@ function chunkCards<T>(cards: T[], size: number): T[][] {
 
 const copy = {
   en: {
-    title: 'NeoBank — Reimagining Banking Twice',
+    title: 'NeoBank: reimagining banking twice',
     description: 'From a research-led app redesign to an AI-native banking experience',
     meta: [
       { label: 'Role', value: 'Lead Product Designer' },
@@ -68,7 +68,7 @@ const copy = {
       { label: 'Deliverable', value: '24 high-fidelity screens (Phase 1) · AI-native concept prototype (Phase 2)', short: '24 screens (Phase 1) · AI concept (Phase 2)' },
     ],
     stats: [
-      { outcome: true, value: '~8s', label: 'Hypothesis: time to first answer (down from ~20s / 4 taps)' },
+      { value: '~8s', label: 'Hypothesis: time to first answer (down from ~20s / 4 taps)' },
       { value: '60–70%', label: 'Hypothesis: AI containment rate for routine requests' },
       { value: '100%', label: 'Design guarantee: money-movement actions requiring explicit confirmation' },
     ],
@@ -122,7 +122,7 @@ const copy = {
     closing: 'The two phases sit side by side on purpose. Phase One is the discipline of research-led redesign; Phase Two is what changes once you stop treating AI as a feature and start treating it as the product.',
   },
   pt: {
-    title: 'NeoBank — Reimaginar a Banca Duas Vezes',
+    title: 'NeoBank: reimaginar a banca duas vezes',
     description: 'De um redesign de app orientado por investigação a uma experiência bancária nativa em IA',
     meta: [
       { label: 'Função', value: 'Lead Product Designer' },
@@ -133,7 +133,7 @@ const copy = {
       { label: 'Entregável', value: '24 ecrãs de alta fidelidade (Fase 1) · protótipo de conceito nativo em IA (Fase 2)', short: '24 ecrãs (Fase 1) · conceito de IA (Fase 2)' },
     ],
     stats: [
-      { outcome: true, value: '~8s', label: 'Hipótese: tempo até à primeira resposta (de ~20s / 4 toques)' },
+      { value: '~8s', label: 'Hipótese: tempo até à primeira resposta (de ~20s / 4 toques)' },
       { value: '60–70%', label: 'Hipótese: taxa de resolução por IA para pedidos de rotina' },
       { value: '100%', label: 'Garantia de design: ações de movimento de dinheiro exigem confirmação explícita' },
     ],

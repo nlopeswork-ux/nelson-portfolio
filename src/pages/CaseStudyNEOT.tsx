@@ -38,7 +38,7 @@ const copy = {
       { value: '1,000+', label: 'design screens' },
       { value: '8', label: 'major modules' },
       { value: '20+', label: 'design sections' },
-      { outcome: true, value: '270+', label: 'usability testing screens' },
+      { value: '270+', label: 'usability testing screens' },
     ],
     overviewTitle: 'Overview',
     overview: [
@@ -56,7 +56,7 @@ const copy = {
     brief: [
       "The companion web platform (see separate case study) had digitised the Fund's core services for desktop. The 2025 Omnichannel phase added a new requirement: a native mobile companion app — NEOT — bringing the same services to citizens on iOS and Android, with full Arabic RTL support, dark mode, and push notifications.",
     ],
-    briefClosing: 'NEOT was not a simplified mobile version of the web platform. It was a citizen-first redesign from scratch: what does a citizen actually need to access from their phone, in what context, in what language, and with what level of connectivity? Those questions drove 18 weeks of discovery and definition before a single production screen was committed.',
+    briefClosing: 'NEOT was not a simplified mobile version of the web platform. It was a citizen-first redesign from scratch: what does a citizen need to access from their phone, in what context, in what language, and with what level of connectivity? Those questions drove 18 weeks of discovery and definition before a single production screen was committed.',
     galleryTitle: 'Prototype gallery',
     galleryIntro: 'Six views from the working prototype, each tied to a specific module.',
     galleryCards: [
@@ -125,10 +125,10 @@ const copy = {
       { label: 'Ferramentas', value: 'Figma · FigJam · Jira · Confluence · Miro · Adobe Creative Suite', short: 'Figma · FigJam · Jira +3' },
     ],
     stats: [
-      { value: '1,000+', label: 'ecrãs de design' },
+      { value: '1.000+', label: 'ecrãs de design' },
       { value: '8', label: 'módulos principais' },
       { value: '20+', label: 'secções de design' },
-      { outcome: true, value: '270+', label: 'ecrãs testados em usabilidade' },
+      { value: '270+', label: 'ecrãs testados em usabilidade' },
     ],
     overviewTitle: 'Visão geral',
     overview: [
@@ -146,7 +146,7 @@ const copy = {
     brief: [
       'A plataforma web complementar (ver o caso em separado) tinha digitalizado os serviços principais do Fundo para desktop. A fase Omnichannel de 2025 trouxe um novo requisito: uma app mobile nativa complementar — a NEOT — a trazer os mesmos serviços aos cidadãos em iOS e Android, com suporte completo a Árabe RTL, modo escuro e notificações push.',
     ],
-    briefClosing: 'A NEOT não foi uma versão mobile simplificada da plataforma web. Foi um redesign centrado no cidadão, construído do zero: o que é que um cidadão precisa mesmo de aceder a partir do telemóvel, em que contexto, em que idioma, e com que nível de conectividade? Estas perguntas orientaram 18 semanas de descoberta e definição antes de ser fechado um único ecrã de produção.',
+    briefClosing: 'A NEOT não foi uma versão mobile simplificada da plataforma web. Foi um redesign centrado no cidadão, construído do zero: o que é que um cidadão precisa de aceder a partir do telemóvel, em que contexto, em que idioma, e com que nível de conectividade? Estas perguntas orientaram 18 semanas de descoberta e definição antes de ser fechado um único ecrã de produção.',
     galleryTitle: 'Galeria de protótipo',
     galleryIntro: 'Seis vistas do protótipo funcional, cada uma associada a um módulo específico.',
     galleryCards: [

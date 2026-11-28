@@ -32,10 +32,10 @@ const studiesBase = [
   { id: 'tamkeen', to: '/work/tamkeen', title: 'National Workforce Digital Platform', category: 'government' as Category, color: 'linear-gradient(135deg, #1E3A5F 0%, #2E6EA6 100%)', initials: 'NWP', image: tamkeenImg },
   { id: 'design-system', to: '/work/design-system', title: 'Internal Design System', category: 'internal-platform' as Category, color: 'linear-gradient(135deg, #2D2D2D 0%, #4A4A6A 100%)', initials: 'DS', image: dsImg },
   { id: 'neot', to: '/work/neot', title: 'NEOT Mobile App', category: 'government' as Category, color: 'linear-gradient(135deg, #003B6F 0%, #0055A5 100%)', initials: 'MOB', image: neotImg },
-  { id: 'neobank', to: '/work/neobank', title: 'NeoBank — Reimagining Banking Twice', category: 'financial-services' as Category, color: 'linear-gradient(135deg, #002FA7 0%, #5B7FE8 100%)', initials: 'NB', image: neobankImg },
+  { id: 'neobank', to: '/work/neobank', title: 'NeoBank: reimagining banking twice', category: 'financial-services' as Category, color: 'linear-gradient(135deg, #002FA7 0%, #5B7FE8 100%)', initials: 'NB', image: neobankImg },
 ]
 
-const studiesText: Record<Lang, Record<string, { summary: string; quote: string | null; quoteAttribution: string | null }>> = {
+const studiesText: Record<Lang, Record<string, { title?: string; summary: string; quote: string | null; quoteAttribution: string | null }>> = {
   en: {
     intelliforge: { summary: 'Turned 200 manual close cycles into a governed, auditable system.', quote: 'The confidence scoring changed how fast the team could move — cases that sat in review for a day now clear in minutes.', quoteAttribution: 'Head of Delivery, the client' },
     onerak: { summary: '18/18 services unified, 97.8% task success, 82% fewer support calls.', quote: 'What used to take a full audit cycle to trace, we can now walk through in one meeting.', quoteAttribution: 'Engagement Lead, KPMG' },
@@ -50,7 +50,7 @@ const studiesText: Record<Lang, Record<string, { summary: string; quote: string 
     tamkeen: { summary: 'Substituiu um processo de financiamento totalmente manual por um ecossistema unificado.', quote: null, quoteAttribution: null },
     'design-system': { summary: 'Uma base partilhada em 15 projetos, entregando o piloto principal 25% mais rápido.', quote: null, quoteAttribution: null },
     neot: { summary: 'Mais de 1.000 ecrãs em 8 módulos, unificando emprego, formação e apoio financeiro.', quote: null, quoteAttribution: null },
-    neobank: { summary: 'De um redesign de app orientado por investigação a uma experiência bancária nativa em IA.', quote: null, quoteAttribution: null },
+    neobank: { title: 'NeoBank: reimaginar a banca duas vezes', summary: 'De um redesign de app orientado por investigação a uma experiência bancária nativa em IA.', quote: null, quoteAttribution: null },
   },
 }
 
