@@ -1003,9 +1003,9 @@ input::placeholder { color: #6B7086; }
 }
 
 /* ── Language toggle (two languages: both always visible) ── */
-.lang-toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: #F2F6FF; }
+.lang-toggle { display: inline-flex; gap: 2px; padding: 0 0 4px; background: transparent; border-bottom: 2px solid #F2F6FF; }
 .lang-toggle-btn { position: relative; border: 0; background: transparent; cursor: pointer; padding: 5px 11px; border-radius: 999px; font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: #4A4F63; transition: background-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 120ms var(--ease-out); }
-.lang-toggle-btn.active { background: #002FA7; color: #FFFFFF; }
+.lang-toggle-btn.active { background: #F2F6FF; color: #12141F; font-weight: 700; }
 .lang-toggle-btn:active { transform: scale(0.97); }
 .lang-toggle-btn:focus-visible { outline: 2px solid #002FA7; outline-offset: 2px; }
 @media (hover: hover) and (pointer: fine) {
@@ -1451,6 +1451,16 @@ html { scrollbar-gutter: stable; }
    drops that white into the page background, so it sits on the hero like the rest of the content. */
 .hv1-hero-media { position: relative; isolation: isolate; aspect-ratio: 5 / 4; margin-right: -32px; background: #FFFFFF; }
 .hv1-hero-media video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.showreel { position: relative; width: 100%; height: 100%; }
+/* Pause/play: a 36px circle with a 44px hit area, in the video's bottom-right corner (inside its white margin) */
+.showreel-toggle { position: absolute; right: 2%; bottom: 2%; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; display: grid; place-items: center; z-index: 1; }
+.showreel-toggle > span { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #FFFFFF; border: 1px solid rgba(18, 20, 31, 0.12); color: var(--color-primary); transition: transform 120ms var(--ease-out), border-color 200ms var(--ease-out); }
+.showreel-toggle svg { fill: currentColor; display: block; }
+.showreel-toggle:active > span { transform: scale(0.97); }
+.showreel-toggle:focus-visible { outline: none; }
+.showreel-toggle:focus-visible > span { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .showreel-toggle:hover > span { border-color: rgba(0, 47, 167, 0.4); } }
+@media (prefers-reduced-motion: reduce) { .showreel-toggle > span { transition: none; } }
 @media (max-width: 900px) {
   .hv1-hero-grid { grid-template-columns: minmax(0, 1fr); }
   .hv1-hero-media { width: 100%; max-width: 720px; }

@@ -112,7 +112,10 @@ Estado atual, do `index.css`:
 - About: pincel nasce no canto da foto e termina com o ponto laranja (chega depois do traço); filosofia em caixas tingidas com números 01–05 e sem pontos laranja (única exceção à regra "caixa tingida só para dados"); citação em `--font-display`; treemap só em azuis; metodologias com um único tratamento. Sem Georgia em nenhum sítio.
 - Work: citações nos cartões sem caixa cinzenta; removido o brilho laranja/azul atrás de "How I work with AI agents".
 - Journey: a roda é recortada em cima (título) e em baixo (rodapé); o brilho do cabeçalho mantém-se.
-- Copy EN/PT: voz calma, sem "actually/realmente", sem travessões em títulos e leads, títulos em sentence case, "caso" como termo único. Rodapé PT: "Feito com cuidado e um toque de irreverência."
+- Copy EN/PT: voz calma, sem "actually/realmente", sem travessões em títulos e leads, títulos em sentence case, "caso de estudo" como termo único. Rodapé PT: "Feito com cuidado e um toque de irreverência."
+- Copy PT-PT (2026-11-29): revisão completa. Sem "tu" nem "você" (infinitivo, frases impessoais, "quem"); decalques do inglês reescritos; botões uniformes ("Ver projetos", "Ver caso de estudo", "Ver colaborações"); meses e rótulos por traduzir passam a PT; H1 "Sistemas de produto para decisões críticas". Regras e glossário em AGENTS.md, secção "PT-PT copy".
+- Copy EN (2026-11-29): revisão anti-fórmulas (definição pela negação, travessões, -ing vazios, vocabulário de IA, tríades, fecho genérico); botões "See case studies" / "Read the case study"; citação de About substituída por uma frase só. Regras em AGENTS.md, secção "EN copy".
+- Language toggle: versão leve (selecionado = azul claro `#F2F6FF`, tinta `#12141F`, bold, como o menu ativo; sem selecionado transparente; sublinhado de 2px na cor do selecionado).
 
 **Mantido de propósito.** Brilho do Journey, marquee de skills, faixa de métricas dos cases (cartões e sombra), vídeo do hero (fica para depois).
 

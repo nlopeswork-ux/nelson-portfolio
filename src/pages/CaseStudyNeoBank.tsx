@@ -57,8 +57,8 @@ function chunkCards<T>(cards: T[], size: number): T[][] {
 
 const copy = {
   en: {
-    title: 'NeoBank: reimagining banking twice',
-    description: 'From a research-led app redesign to an AI-native banking experience',
+    title: 'NeoBank: redesigning the same bank twice',
+    description: 'First a research-led app redesign, then a banking experience built around AI',
     meta: [
       { label: 'Role', value: 'Lead Product Designer' },
       { label: 'Client', value: 'Retail bank engagement / internal concept', short: 'Retail bank engagement' },
@@ -123,7 +123,7 @@ const copy = {
   },
   pt: {
     title: 'NeoBank: reimaginar a banca duas vezes',
-    description: 'De um redesign de app orientado por investigação a uma experiência bancária nativa em IA',
+    description: 'Do redesign de uma app com base em investigação a uma experiência bancária pensada de raiz para IA',
     meta: [
       { label: 'Função', value: 'Lead Product Designer' },
       { label: 'Cliente', value: 'Colaboração com banco de retalho / conceito interno', short: 'Colaboração com banco de retalho' },
