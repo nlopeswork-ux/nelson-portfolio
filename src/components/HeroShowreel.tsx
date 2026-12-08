@@ -3,9 +3,8 @@ import showreelMp4 from '../imports/hero-showreel.mp4'
 import showreelWebm from '../imports/hero-showreel.webm'
 import showreelPoster from '../imports/hero-showreel-poster.jpg'
 
-// Muted looping showreel (autoplay needs muted). It plays only while on screen, pauses while a
-// fine pointer hovers it (and resumes on leave unless the visitor pressed pause), and has a
-// pause/play control. With reduced motion it stays on the poster (a frame of the OneRAK chapter)
+// Muted looping showreel (autoplay needs muted). It plays only while on screen and has a
+// pause/play control; hovering it does nothing. With reduced motion it stays on the poster (a frame of the OneRAK chapter)
 // and the control is not shown. preload="auto" because it sits in the hero, above the fold.
 // `reveal` adds the hero entrance ("the dot opens the work") and the recede on scroll.
 type Props = { label: string; pauseLabel: string; playLabel: string; reveal?: boolean }
@@ -15,7 +14,7 @@ const REVEAL_START_MS = 300 // matches the delay of the clip circle in index.css
 export default function HeroShowreel({ label, pauseLabel, playLabel, reveal = false }: Props) {
   const rootRef = useRef<HTMLDivElement>(null)
   const ref = useRef<HTMLVideoElement>(null)
-  const state = useRef({ inView: false, hover: false, userPaused: false, revealed: !reveal })
+  const state = useRef({ inView: false, userPaused: false, revealed: !reveal })
   const [userPaused, setUserPaused] = useState(false)
   const [reduced, setReduced] = useState(false)
 
@@ -23,7 +22,7 @@ export default function HeroShowreel({ label, pauseLabel, playLabel, reveal = fa
     const el = ref.current
     if (!el) return
     const s = state.current
-    if (s.revealed && s.inView && !s.hover && !s.userPaused) el.play().catch(() => {})
+    if (s.revealed && s.inView && !s.userPaused) el.play().catch(() => {})
     else el.pause()
   }
 
@@ -75,21 +74,15 @@ export default function HeroShowreel({ label, pauseLabel, playLabel, reveal = fa
     }
   }, [reveal])
 
-  const finePointer = () => !!window.matchMedia?.('(hover: hover) and (pointer: fine)').matches
-  const onEnter = () => { if (finePointer()) { state.current.hover = true; sync() } }
-  const onLeave = () => { if (state.current.hover) { state.current.hover = false; sync() } }
-  // The control shows the visitor's choice, not the hover pause: "Pause" keeps it paused after the
-  // pointer leaves, "Play" resumes at once (even while hovering).
   const toggle = () => {
     const s = state.current
     s.userPaused = !s.userPaused
-    if (!s.userPaused) s.hover = false
     setUserPaused(s.userPaused)
     sync()
   }
 
   return (
-    <div ref={rootRef} className={reveal ? 'showreel showreel--reveal' : 'showreel'} onMouseEnter={onEnter} onMouseLeave={onLeave}>
+    <div ref={rootRef} className={reveal ? 'showreel showreel--reveal' : 'showreel'}>
       <div className="showreel-clip">
         <video ref={ref} aria-label={label} poster={showreelPoster} muted loop playsInline preload="auto" disablePictureInPicture>
           <source src={showreelWebm} type="video/webm" />
