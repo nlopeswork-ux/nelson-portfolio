@@ -1561,6 +1561,16 @@ html { scrollbar-gutter: stable; }
   100% { opacity: 0; transform: translate(-50%, -50%) scale(2.2); }
 }
 
+/* ── Home intro (HeroIntro.tsx): once per session, wide screens, no reduced motion ──
+   The spiral cards stream in as a wave, coil into the showreel slot and the video takes over on the same frame.
+   Until then the hero entrance waits (paused, so it plays in full afterwards) and the video is hidden. */
+.hero-intro { position: fixed; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
+.hero-intro img { position: absolute; left: 0; top: 0; height: auto; max-width: none; will-change: transform, opacity; }
+.hv1-hero--intro .hero-rise, .hv1-hero--intro .hero-line-in, .hv1-hero--intro .hero-line .hero-highlight::after,
+.hv1-hero--intro .hero-line .title-stop, .hv1-hero--intro .showreel-toggle { animation-play-state: paused; }
+.showreel--intro .showreel-clip, .showreel--intro video { animation: none; }
+.showreel--intro-live .showreel-clip { opacity: 0; }
+
 /* Desktop: the hero fills the window except for a sliver of the cards below (64px, plus the 16px
    above the cards), whatever the screen height. Short screens simply take the height they need. */
 @media (min-width: 901px) {
@@ -1868,7 +1878,7 @@ html { scrollbar-gutter: stable; }
 .journey-timeline { position: relative; z-index: 1; }
 
 /* everything on the Journey page paints above the time wheel (heading, timeline, footer) */
-.journey-page > *:not(.jw) { position: relative; z-index: 1; }
+.journey-page > *:not(.jw):not(.site-nav) { position: relative; z-index: 1; }
 
 /* wide screens: the page heading starts on the same line as the active date on the wheel (label sits at 0.32 of the radius) */
 @media (min-width: 1100px) {
