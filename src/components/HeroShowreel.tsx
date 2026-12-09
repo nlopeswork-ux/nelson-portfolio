@@ -18,25 +18,49 @@ export default function HeroShowreel({ label, pauseLabel, playLabel, reveal = fa
   const [userPaused, setUserPaused] = useState(false)
   const [reduced, setReduced] = useState(false)
 
+  const retries = useRef({ n: 0, timer: 0 })
+
+  // Safari refuses play() while the video is not visible, and during the reveal the clip
+  // circle is still closed: retry every 250 ms (up to ~5 s) until the circle has opened.
   const sync = () => {
     const el = ref.current
     if (!el) return
     const s = state.current
-    if (s.revealed && s.inView && !s.userPaused) el.play().catch(() => {})
-    else el.pause()
+    const r = retries.current
+    clearTimeout(r.timer)
+    if (s.revealed && s.inView && !s.userPaused) {
+      if (el.paused) el.play().then(() => { r.n = 0 }, () => { if (r.n++ < 20) r.timer = window.setTimeout(sync, 250) })
+    } else if (!el.paused) el.pause()
   }
 
   useEffect(() => {
     const el = ref.current
     if (!el) return
     if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) { setReduced(true); el.pause(); return }
+    // A refused or interrupted play() (Safari energy saver, a page restored from the back/forward
+    // cache, a background tab) used to leave the poster up for good: try again when the video can
+    // play, when the page is shown again, and on the first interaction.
+    el.muted = true; el.defaultMuted = true; el.setAttribute('muted', '')
+    const retry = () => { if (!document.hidden) sync() }
+    const media = ['loadeddata', 'canplay'] as const
+    const page = ['pointerdown', 'keydown', 'touchstart'] as const
+    media.forEach(t => el.addEventListener(t, retry))
+    page.forEach(t => window.addEventListener(t, retry, { passive: true }))
+    window.addEventListener('pageshow', retry)
+    document.addEventListener('visibilitychange', retry)
+    const unlisten = () => {
+      media.forEach(t => el.removeEventListener(t, retry))
+      page.forEach(t => window.removeEventListener(t, retry))
+      window.removeEventListener('pageshow', retry)
+      document.removeEventListener('visibilitychange', retry)
+    }
     // Playback starts together with the reveal, not behind the closed circle.
     const timer = state.current.revealed ? 0 : window.setTimeout(() => { state.current.revealed = true; sync() }, REVEAL_START_MS)
-    if (typeof IntersectionObserver === 'undefined') { state.current.inView = true; sync(); return () => clearTimeout(timer) }
+    if (typeof IntersectionObserver === 'undefined') { state.current.inView = true; sync(); return () => { clearTimeout(timer); unlisten() } }
     const io = new IntersectionObserver(([e]) => { state.current.inView = e.isIntersecting; sync() }, { threshold: 0.2 })
     // Observe the slot, not the video: the closed clip circle would report the video as off screen.
     io.observe(rootRef.current ?? el)
-    return () => { clearTimeout(timer); io.disconnect() }
+    return () => { clearTimeout(timer); clearTimeout(retries.current.timer); io.disconnect(); unlisten() }
   }, [])
 
   // The ring has to end on the edge of the clip circle: circle(72%) is measured against the
