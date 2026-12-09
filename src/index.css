@@ -1028,11 +1028,11 @@ input::placeholder { color: #6B7086; }
   border: 1px solid rgba(20,30,60,0.12);
   border-radius: 20px; box-shadow: 0 10px 30px rgba(20,30,60,0.14);
   transform: translateZ(0);
-  transition: top 360ms var(--ease-out), max-width 360ms var(--ease-out), box-shadow 360ms var(--ease-out);
+  transition: top 360ms var(--ease-out), max-width 360ms var(--ease-out), padding 360ms var(--ease-out), box-shadow 360ms var(--ease-out);
 }
 .site-nav.is-scrolled {
-  top: 10px; max-width: 540px;
-  padding-left: 16px; padding-right: 16px;
+  top: 12px; max-width: 1040px;
+  padding: 10px 22px;
   box-shadow: 0 8px 24px rgba(20,30,60,0.12);
 }
 @media (prefers-reduced-motion: reduce) { .site-nav { transition: none; } }
@@ -1560,16 +1560,6 @@ html { scrollbar-gutter: stable; }
   35% { opacity: 1; transform: translate(-50%, -50%) scale(1); animation-timing-function: var(--ease-out); }
   100% { opacity: 0; transform: translate(-50%, -50%) scale(2.2); }
 }
-
-/* ── Home intro (HeroIntro.tsx): once per session, wide screens, no reduced motion ──
-   The spiral cards stream in as a wave, coil into the showreel slot and the video takes over on the same frame.
-   Until then the hero entrance waits (paused, so it plays in full afterwards) and the video is hidden. */
-.hero-intro { position: fixed; inset: 0; z-index: 40; pointer-events: none; overflow: hidden; }
-.hero-intro img { position: absolute; left: 0; top: 0; height: auto; max-width: none; will-change: transform, opacity; }
-.hv1-hero--intro .hero-rise, .hv1-hero--intro .hero-line-in, .hv1-hero--intro .hero-line .hero-highlight::after,
-.hv1-hero--intro .hero-line .title-stop, .hv1-hero--intro .showreel-toggle { animation-play-state: paused; }
-.showreel--intro .showreel-clip, .showreel--intro video { animation: none; }
-.showreel--intro-live .showreel-clip { opacity: 0; }
 
 /* Desktop: the hero fills the window except for a sliver of the cards below (64px, plus the 16px
    above the cards), whatever the screen height. Short screens simply take the height they need. */
